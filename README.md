@@ -7,7 +7,7 @@
 *A C programming mini project about daily check-ins and supportive communication.*
 
 **Created by**  
-Gitika K · Anu Darshini P S · Sharu Dharshini S · Roshini D
+Gitika K · Anu Darshini P S · Roshini D
 
 </div>
 
