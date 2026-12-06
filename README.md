@@ -1,28 +1,41 @@
-# PROJECT - SHANTHI
+<div align="center">
 
-### SENSE — Emotional Wellbeing and Parent Support System
+# 🌿 PROJECT - SHANTHI
 
-SENSE is a small, menu-driven C console project for a daily emotional check-in. It uses a simple keyword-based rule system to display an encouraging response. When a response matches a “Needs Support” keyword, the program saves a general notification for the parent interface without saving the child's actual response.
+### **SENSE** · Emotional Wellbeing and Parent Support System
 
-> **Important:** SENSE is an educational prototype, not a medical or mental-health diagnostic tool. Keyword matching can misunderstand context. It does not replace a conversation with a trusted adult or help from a qualified professional. If a child is in immediate danger, contact a trusted adult or local emergency services directly.
+*A C programming mini project about daily check-ins and supportive communication.*
 
-## Features
+**Created by**  
+Gitika K · Anu Darshini P S · Sharu Dharshini S · Roshini D
 
-- Child daily check-in through the console.
-- Basic response categories: Positive, Neutral, and Needs Support.
-- Supportive messages based on the detected category.
-- Parent menu to view notifications and see the total count.
-- Notifications include a generated ID, date/time, status, and general message.
-- The child's free-text response is analyzed in memory and is **not written to the notification file**.
+</div>
 
-## Requirements
+---
 
-- A C compiler such as GCC or Clang.
-- A terminal or command prompt.
+## ✨ About the Project
 
-The program uses standard C library features and can be built as C11.
+SENSE is a menu-driven **C11 console prototype**. A child can enter a short description of their day, and the program uses simple keyword rules to display an encouraging message. If it detects a response that may need support, it saves a **general notification** for the parent menu.
 
-## Compile and run
+The child's written response is analyzed in memory only; it is **not saved** in the notification file.
+
+## 🚀 Features
+
+| Feature | What it does |
+|---|---|
+| 🧒 Daily check-in | Lets a child share a short response in the console |
+| 💬 Supportive replies | Shows a message based on basic keyword matching |
+| 👨‍👩‍👧 Parent menu | Displays saved notifications and their total count |
+| 🕒 Date and time | Adds a timestamp to each notification |
+| 🔒 Response privacy | Saves a general notice, not the child's typed response |
+| ✅ Input checks | Handles invalid menu choices, blank answers, and long input |
+
+## 🧰 Requirements
+
+- GCC or Clang with C11 support
+- A terminal or command prompt
+
+## ▶️ Build and Run
 
 ### Linux / macOS
 
@@ -31,27 +44,65 @@ gcc -std=c11 -Wall -Wextra -pedantic main.c -o sense
 ./sense
 ```
 
-### Windows with MinGW-w64
+### Windows (MinGW-w64)
 
 ```bash
 gcc -std=c11 -Wall -Wextra -pedantic main.c -o sense.exe
 sense.exe
 ```
 
-You can also open `main.c` in Code::Blocks or Visual Studio Code and build it with a GCC-compatible compiler.
+## 🕹️ How to Use
 
-## How to use
+1. Run the program.
+2. Choose **1** for a child check-in and type a response, for example: `I am sad`.
+3. Read the supportive message shown by SENSE.
+4. Choose **2** to open the parent application and view general notifications.
+5. Choose **3** to exit or return to the previous menu.
 
-1. Choose **1. Child Daily Check-in** and enter a short description of the day.
-2. SENSE displays a message based on simple keywords.
-3. If a difficult-day keyword is found, a general parent notification is appended to `sense_records.dat` in the program's current working directory.
-4. Choose **2. Parent Application** to view notifications or the total notification count.
-5. Choose **3. Exit** to close the program.
+### Example interaction
 
-The data file is created automatically the first time a notification is saved. It is a local binary file and is not a plain-text document.
+```text
+Choose 1-3: 1
+Your response: I am sad
 
-## Keyword rules
+Thank you for checking in. Here is a response to what you shared:
+I'm sorry you're feeling this way. Your feelings matter, and you deserve to be heard.
+```
 
-The prototype currently checks for these English keyword fragments:
+## 🧠 How the Prototype Classifies Responses
 
-- **Needs Support:** `sad`, 
+The program looks for a limited set of English words and phrases. Difficult-feeling and safety-related terms are checked before positive terms. This is a **basic rule-based demonstration**, not true language understanding.
+
+It can misunderstand context, miss words it does not recognize, or misread negation (for example, “I am not sad”). Do not rely on it to decide whether a child is safe.
+
+## 📁 Project Files
+
+```text
+PROJECT-SHANTHI/
+├── main.c       # C source code
+├── README.md    # Project overview and instructions
+└── .gitignore   # Excludes generated data and executable files
+```
+
+When the program saves its first notification, it creates `sense_records.dat` in its working folder. This is local binary data. The `.gitignore` file excludes it, along with compiled executables, from Git by default.
+
+## 🛡️ Important Safety and Privacy Note
+
+> **SENSE is an educational prototype—not a medical, psychological, or crisis-assessment tool.** Its keyword rules are limited and may be wrong. It does not replace support from a trusted adult or qualified professional. If someone is in immediate danger, tell a trusted adult and contact local emergency services.
+
+The program does not provide accounts, encryption, or secure multi-user storage. Do not commit real or sensitive notification data to a public repository.
+
+## 🔮 Future Improvements
+
+- Add Tamil and other language support with careful testing.
+- Improve the keyword rules and add a broader test suite.
+- Design secure storage, privacy controls, and an appropriate adult-support workflow.
+
+---
+
+<div align="center">
+
+**Academic mini project · Programming in C**  
+Built to demonstrate functions, structures, arrays, string handling, conditionals, date/time, and file handling.
+
+</div>
