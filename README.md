@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🌿 PROJECT - SHANTHI
+# 🌿 SENSE
 
-### **SENSE** · Emotional Wellbeing and Parent Support System
+### Emotional Wellbeing and Parent Support System
 
 *A C programming mini project about daily check-ins and supportive communication.*
 
@@ -78,7 +78,7 @@ It can misunderstand context, miss words it does not recognize, or misread negat
 ## 📁 Project Files
 
 ```text
-PROJECT-SHANTHI/
+SENSE/
 ├── main.c       # C source code
 ├── README.md    # Project overview and instructions
 └── .gitignore   # Excludes generated data and executable files
